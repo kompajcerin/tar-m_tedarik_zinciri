@@ -1,0 +1,266 @@
+{
+	"compiler": {
+		"version": "0.8.34+commit.80d5c536"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": false,
+						"internalType": "string",
+						"name": "urunID",
+						"type": "string"
+					},
+					{
+						"indexed": false,
+						"internalType": "string",
+						"name": "urunAdi",
+						"type": "string"
+					},
+					{
+						"indexed": true,
+						"internalType": "address",
+						"name": "uretici",
+						"type": "address"
+					}
+				],
+				"name": "UrunEklendi",
+				"type": "event"
+			},
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": false,
+						"internalType": "string",
+						"name": "urunID",
+						"type": "string"
+					},
+					{
+						"indexed": false,
+						"internalType": "string",
+						"name": "yeniKonum",
+						"type": "string"
+					},
+					{
+						"indexed": false,
+						"internalType": "int256",
+						"name": "yeniSicaklik",
+						"type": "int256"
+					},
+					{
+						"indexed": false,
+						"internalType": "string",
+						"name": "yeniDurum",
+						"type": "string"
+					}
+				],
+				"name": "UrunGuncellendi",
+				"type": "event"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "_urunID",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "_urunAdi",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "_uretimTarihi",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "_konum",
+						"type": "string"
+					},
+					{
+						"internalType": "int256",
+						"name": "_sicaklik",
+						"type": "int256"
+					},
+					{
+						"internalType": "string",
+						"name": "_durum",
+						"type": "string"
+					}
+				],
+				"name": "urunEkle",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "_urunID",
+						"type": "string"
+					}
+				],
+				"name": "urunGetir",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					},
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					},
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					},
+					{
+						"internalType": "int256",
+						"name": "",
+						"type": "int256"
+					},
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "_urunID",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "_yeniKonum",
+						"type": "string"
+					},
+					{
+						"internalType": "int256",
+						"name": "_yeniSicaklik",
+						"type": "int256"
+					},
+					{
+						"internalType": "string",
+						"name": "_yeniDurum",
+						"type": "string"
+					}
+				],
+				"name": "urunGuncelle",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"name": "urunler",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "urunID",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "urunAdi",
+						"type": "string"
+					},
+					{
+						"internalType": "address",
+						"name": "uretici",
+						"type": "address"
+					},
+					{
+						"internalType": "string",
+						"name": "uretimTarihi",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "konum",
+						"type": "string"
+					},
+					{
+						"internalType": "int256",
+						"name": "sicaklik",
+						"type": "int256"
+					},
+					{
+						"internalType": "string",
+						"name": "durum",
+						"type": "string"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			".git/TarimTedarikZinciri.sol": "TarimTedarikZinciri"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		".git/TarimTedarikZinciri.sol": {
+			"keccak256": "0xce527e7d5a889cdfa8979a2eb779a802c0ef4c9a682b158b95812edefba74bb5",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://6ab0817b358e60e2500d0ea433b178b6adab7614cad633747fda649cf4045e34",
+				"dweb:/ipfs/QmVxXzGhqPHgEP5PHSt83fhfcSmBKiDS6Yp1C89YbuVfNj"
+			]
+		}
+	},
+	"version": 1
+}
